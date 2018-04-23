@@ -51,6 +51,7 @@ Click to proceed to YouTube.
 
 
 # **Programming Code**
+See this repository for the code. This code reads the temperature sensor and turns the blanket on/off in response.
 
 
 # **Test Equipment & Procedures**
