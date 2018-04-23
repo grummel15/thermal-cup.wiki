@@ -12,16 +12,27 @@ The purpose of the thermal cup was to allow for sustained heating of beverages w
 * Detachable from container for safe troubleshooting
 * Runs from a simple 7.4V rechargeable battery source
 * MOSFET switch to turn thermo-electric blanket and circuit on/off
+* Insulation foam inside of cup to trap heat 
+
+# **Video**
+Click to proceed to YouTube.
 
 # **Materials**
 ### *Materials*
 * 7.4V rechargeable battery
+* Micro-USB Cable (for charging battery)
 * 4.7kΩ resistor
-* SparkFun ESP32 Thing
+* resistor
+* 5V Converter
+* MOSFET Switch
+* Thermo-electric Blanket
+* SparkFun ESP32 Thing Microcontroller
 * Waterproof Temperature Probe
 * Breadboard
 * Wires
+* Stainless Steel & Copper Insulated Cup
 * Hot Glue
+* Spray Insulation Foam 
 
 ### *Tools*
 * Hot Glue Gun
@@ -30,4 +41,29 @@ The purpose of the thermal cup was to allow for sustained heating of beverages w
 * Hammer
 * Flat Head Screwdriver
 
+# **Assembly Procedure**
 
+
+# **Schematics**
+
+
+# **Engineering Drawings**
+
+
+# **Programming Code**
+
+
+# **Test Equipment & Procedures**
+
+
+# **Test Results**
+
+
+# **Discussion**
+### *Design Decisions*
+
+
+### *Test Results*
+
+
+# **References**
