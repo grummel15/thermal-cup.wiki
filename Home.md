@@ -27,7 +27,7 @@ Click to proceed to YouTube.
 * MOSFET Switch
 * Thermo-electric Blanket
 * SparkFun ESP32 Thing Microcontroller
-* Waterproof Temperature Probe
+* LM Series Precision Temperature Sensor
 * Breadboard
 * Wires
 * Stainless Steel & Copper Insulated Cup
