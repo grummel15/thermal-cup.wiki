@@ -45,10 +45,10 @@ Click to proceed to YouTube.
 
 
 # **Schematics**
-See the <code> page for additional photos of the circuit.
+See the Code page for additional photos of the circuit.
 
 # **Engineering Drawings**
-See the <code> page for additional photos of the circuit.
+See the Code page for additional photos of the circuit.
 
 # **Programming Code**
 See this repository for the code. This code reads the temperature sensor and turns the blanket on/off in response.
