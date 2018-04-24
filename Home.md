@@ -52,7 +52,7 @@ After obtaining the Ozark Trail Mug, a disassembly of the cup was established by
 See the Code page for additional photos of the circuit.
 
 # **Engineering Drawings**
-See the Code page for additional photos of the circuit.
+See the Code page for additional photos of the 3D printed design.
 
 # **Programming Code**
 See this repository for the code. This code reads the temperature sensor and turns the blanket on/off in response.
