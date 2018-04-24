@@ -64,6 +64,11 @@ See this repository for the code. This code reads the temperature sensor and tur
 
 # **Discussion**
 ### *Design Decisions*
+In building the cup, we opted to purchase a cheap metal travel mug for its insulating properties. Our thinking was that the better insulated mug would lose much less heat than a poorly insulated plastic cup. To meet this criteria, the Ozark Trail mug from Walmart was selected. 
+
+We also required a heating element for the project, and had to decide between more powerful semiconductor elements or a highly resistant heating blanket. The semiconductor element required a battery that was larger than our intended travel design, therefore leading us to using the Ultra Heating Fabric. This blanket required a slightly larger battery than we intended, and the voltage had to be stepped down to 5V to run the ESP32 Thing from Sparkfun. This lead to our inclusion of the voltage regulator. However, because the board was not at the voltage needed to run the blanket element, a MOSFET was required to bring the voltage back up to the value necessary to heat at an appropriate level. 
+
+Finally, there existed many complications with our intended temperature sensor. The Waterproof DS18B20 OneWire sensor was our intended sensor to determine the temperature of the liquid. However, the sensor was not compatible with our existing circuit. In the end, we switched to the National Semiconductor line of Precision Temperature Sensor currently in our circuit. This sensor is not waterproof, and is not as accurate as the DS18B20 was to be, but it drastically simplified the code and could be attached to the copper insert of the travel mug to read a similar temperature to that of the liquid. 
 
 
 ### *Test Results*
