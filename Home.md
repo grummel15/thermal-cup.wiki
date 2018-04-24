@@ -22,7 +22,7 @@ Click to proceed to YouTube.
 * 7.4V rechargeable battery
 * Micro-USB Cable (for charging battery)
 * 4.7kΩ resistor
-* resistor
+* 1kΩ resistor
 * 5V Converter
 * MOSFET Switch
 * Thermo-electric Blanket
