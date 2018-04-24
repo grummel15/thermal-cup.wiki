@@ -42,6 +42,10 @@ Click to proceed to YouTube.
 * Flat Head Screwdriver
 
 # **Assembly Procedure**
+The first part of the assembly was to assemble the circuit used. This was done using an ESP32 thing micro-controller. The micro-controller received power from the lithium ion battery through a 5V converter. This 5V converter then goes through and powers the temperature sensor, while the thermoelectric blanket is turned on and off using a MOSFET. 
+
+After obtaining the Ozark Trail Mug, a disassembly of the cup was established by taking the bottom cap off and cutting the bottom end of the cup. This was done to access the inner membrane of the cup so the thermoelectric blanket could be attached to the inside of the cup. Once this was done, the circuit board was placed in the 3D printed extension. 
+
 
 
 # **Schematics**
