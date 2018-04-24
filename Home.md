@@ -57,8 +57,6 @@ See this repository for the code. This code reads the temperature sensor and tur
 # **Test Equipment & Procedures**
 
 
-# **Test Results**
-
 
 # **Discussion**
 ### *Design Decisions*
