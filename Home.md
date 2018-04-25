@@ -72,7 +72,7 @@ Finally, there existed many complications with our intended temperature sensor. 
 
 
 ### *Test Results*
-
+Refer to the code page where data concerning the thermoelectric blanket can be found under file name <BAE 305 Data>
 
 # **References**
 *Arduino. (2018). ReadAnalogVoltage. Retrieved from: www.arduino.cc/en/Tutorial/ReadAnalogVoltage
