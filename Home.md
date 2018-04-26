@@ -5,7 +5,7 @@ Welcome to the thermal-cup wiki!
 Built by: Megan Davisson, Greg Rummel, and Bo Smith/Spring 2018/BAE 305
 
 # **Summary**
-The purpose of the thermal cup was to allow for sustained heating of beverages while drinking. Warm drinks cool quickly in cool conditions without the application of heat. With the Thermal Cup, the beverage will be sustained at a temperature of 80° F. This system could be useful in other applications when applied at a different scale, such as heating of a home aquarium, swimming pool, or bathtub.
+The purpose of the thermal cup was to allow for sustained heating of beverages while drinking. Warm drinks cool quickly in cool conditions without the application of heat. With the Thermal Cup, the beverage will be sustained at a minimum temperature of 80° F. This system could be useful in other applications when applied at a different scale, such as heating of a home aquarium, swimming pool, or bathtub.
 
 # **Features**
 * Warms beverages over time using thermo-electric blanket
@@ -59,7 +59,12 @@ See this repository for the code. This code reads the temperature sensor and tur
 
 
 # **Test Equipment & Procedures**
+### *Equipment*
+* Infrared Temperature Sensor
+* Multimeter
+* Thermometer
 
+We tested our heating pad by turning the circuit on and pointing the Infrared Temperature Sensor at the pad. This helped us to determine the heating capabilities of the pad. We tested the completed circuit and all of the components using a multimeter. This was to make sure that each component had the appropriate voltage/current running through it to function as intended. When the cup was completed, we inserted the thermometer in the water at the top of the cup. This was to test the functionality of the entire cup to see if the water would actually get hot. 
 
 
 # **Discussion**
