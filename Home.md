@@ -21,10 +21,10 @@ Click to proceed to YouTube.
 ### *Materials*
 * 7.4V rechargeable battery
 * Micro-USB Cable (for charging battery)
-* One 1kΩ resistor
-* Three 330Ω resistors
+* 1kΩ resistor
+* 3x 330Ω resistors
 * 5V Converter
-* Two NPN Transistors
+* 2x NPN Transistors
 * Thermo-electric Blanket
 * SparkFun ESP32 Thing Microcontroller
 * LM Series Precision Temperature Sensor
