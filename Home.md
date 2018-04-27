@@ -15,6 +15,7 @@ The purpose of the thermal cup was to allow for sustained heating of beverages w
 * Insulation foam inside of cup to trap heat 
 
 # **Video**
+https://youtu.be/ryDpx3QG2QU
 Click to proceed to YouTube.
 
 # **Materials**
